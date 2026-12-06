@@ -1,3 +1,6 @@
+from silnik import createCombination
+from ocena import ocena
+
 def koloruj(przyjete,poprawnosc):
     licznik = 0
     for i in range(0,4): #zmiana koloru
@@ -19,12 +22,12 @@ def koloruj(przyjete,poprawnosc):
 def wyswietl():
     rozwiazanie = 0
     print(f"{"MasterMind":-^48}")
-    los = "1234" # createCombination()
+    los = createCombination()
     for i in range(1,8):
         print(f"[{i}] ", end="")
         urzytkownik = input("podaj: ")
         if len(urzytkownik)==4:
-            ocena="0012" # ocena(los,urzytkownik)
+            ocena= ocena(los,urzytkownik)
             if koloruj(urzytkownik,ocena):
                 rozwiazanie = i
                 break
@@ -33,4 +36,5 @@ def wyswietl():
     if rozwiazanie!=0:
         print(f"\033[32mBrawo udało ci się rozwiązać w: {rozwiazanie} próboach \033[0m")
     else:
-        print("niestety nie udało się rozwiązać, oto poprawny wynik: ",los)
+        print(f"\033[31mniestety nie udało się rozwiązać \033[0m")
+        print("oto poprawny wynik:",los)
