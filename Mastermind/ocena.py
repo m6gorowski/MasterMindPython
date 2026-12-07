@@ -29,8 +29,4 @@ def ocena(kod,dane):
                 wynik[i]='2'
                 kod[j]=''
                 break
-    print(dane)
-    print(kod)
     return wynik
-
-print(ocena(str(1234),str(1234)))
