@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>e0c9b711-b362-4891-b037-9b14c877c66b</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Mastermind.py</StartupFile>
+    <StartupFile>interfejs.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,7 +21,10 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="interfejs.py" />
     <Compile Include="Mastermind.py" />
+    <Compile Include="ocena.py" />
+    <Compile Include="silnik.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
