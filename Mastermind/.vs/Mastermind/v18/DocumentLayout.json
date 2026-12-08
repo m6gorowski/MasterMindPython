@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E0C9B711-B362-4891-B037-9B14C877C66B}|Mastermind.pyproj|C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\Mastermind.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{E0C9B711-B362-4891-B037-9B14C877C66B}|Mastermind.pyproj|solutionrelative:Mastermind.py||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E0C9B711-B362-4891-B037-9B14C877C66B}|Mastermind.pyproj|C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\interfejs.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{E0C9B711-B362-4891-B037-9B14C877C66B}|Mastermind.pyproj|solutionrelative:interfejs.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -26,11 +22,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "silnik.py",
               "DocumentMoniker": "C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\silnik.py",
               "RelativeDocumentMoniker": "silnik.py",
@@ -38,24 +34,12 @@
               "RelativeToolTip": "silnik.py",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-12-07T19:52:35.373Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Mastermind.py",
-              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\Mastermind.py",
-              "RelativeDocumentMoniker": "Mastermind.py",
-              "ToolTip": "C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\Mastermind.py",
-              "RelativeToolTip": "Mastermind.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-12-07T19:45:44.77Z",
+              "WhenOpened": "2026-12-07T19:52:35.373Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "ocena.py",
               "DocumentMoniker": "C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\ocena.py",
               "RelativeDocumentMoniker": "ocena.py",
@@ -67,15 +51,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "interfejs.py",
               "DocumentMoniker": "C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\interfejs.py",
               "RelativeDocumentMoniker": "interfejs.py",
               "ToolTip": "C:\\Users\\Dell\\Documents\\GitHub\\MasterMindPython\\Mastermind\\interfejs.py",
               "RelativeToolTip": "interfejs.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACwAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-12-07T19:49:06.225Z"
+              "WhenOpened": "2026-12-07T19:49:06.225Z",
+              "EditorCaption": ""
             }
           ]
         }

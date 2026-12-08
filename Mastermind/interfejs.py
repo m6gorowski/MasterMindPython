@@ -37,7 +37,7 @@ def wyswietl():
         else:
             print("\033[31m podano złą długość \033[0m")
     if rozwiazanie!=0:
-        print(f"\033[32mBrawo udało ci się rozwiązać w: {rozwiazanie} próboach \033[0m")
+        print(f"\033[32mBrawo udało ci się rozwiązać w: {rozwiazanie} próbach \033[0m")
     else:
         print(f"\033[31mniestety nie udało się rozwiązać \033[0m")
         print("oto poprawny wynik:",los)
