@@ -1,5 +1,5 @@
 from silnik import createCombination
-from ocena import ocena
+from ocena import ocena as o
 
 def koloruj(przyjete,poprawnosc):
     licznik = 0
@@ -22,12 +22,15 @@ def koloruj(przyjete,poprawnosc):
 def wyswietl():
     rozwiazanie = 0
     print(f"{"MasterMind":-^48}")
+    print(f"\033[31mczerwony\033[0m-nie występuje")
+    print(f"\033[33mżółty\033[0m-występuje ale w innym miejscu")
+    print(f"\033[32mzielony\033[0m-poprawne miejsce")
     los = createCombination()
     for i in range(1,8):
         print(f"[{i}] ", end="")
         urzytkownik = input("podaj: ")
         if len(urzytkownik)==4:
-            ocena= ocena(los,urzytkownik)
+            ocena = o(los,urzytkownik)
             if koloruj(urzytkownik,ocena):
                 rozwiazanie = i
                 break
@@ -38,3 +41,8 @@ def wyswietl():
     else:
         print(f"\033[31mniestety nie udało się rozwiązać \033[0m")
         print("oto poprawny wynik:",los)
+    powtorka = input("Chcesz zagrać jeszcze raz? [yes/no]: ")
+    if powtorka=="yes":
+        wyswietl()
+
+wyswietl()
